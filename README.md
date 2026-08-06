@@ -14,7 +14,7 @@ Me llaman Joaquín.
 - Quinto puesto general del Examen de Admisión de Ingreso Escolar Nacional UNI 2025-1
 - Primer puesto de la promoción en el ciclo 2025-1 (Primer ciclo)
 - [Primer puesto de la facultad en el ciclo 2025-2 (Segundo ciclo)](https://www.orce.uni.edu.pe/espe02.php?&nomb=INGENIER%CDA%20DE%20SISTEMAS&facu=I&espe=I2&per=252)
-- Primer puesto de la promoción y [tercer puesto de la especialidad en el ciclo 2026-1](https://www.orce.uni.edu.pe/espe02.php?&nomb=INGENIER%CDA%20DE%20SISTEMAS&facu=I&espe=I2&per=261)
+- Primer puesto de la promoción y [tercer puesto de la especialidad en el ciclo 2026-1 (Tercer ciclo)](https://www.orce.uni.edu.pe/espe02.php?&nomb=INGENIER%CDA%20DE%20SISTEMAS&facu=I&espe=I2&per=261)
 - [Excelencia en el curso de Algoritmia y Estructura de Datos de la FIIS UNI con un promedio de 19.4/20.0](https://github.com/mjoacobf/Codigos_Algoritmia_SI205U_2025-2)
 - [Excelencia en el curso de Programación Orientada a Objetos de la FIIS UNI con un promedio de 18.6/20.0](https://github.com/mjoacobf/Pruebas_POO_SI302V_2026-1)
 
