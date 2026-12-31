@@ -1,4 +1,4 @@
-# Mauricio Joaquin Berrospi F. ([mjoacobf](https://github.com/mjoacobf))
+# Mauricio Joaquin Berrospi Frias. ([mjoacobf](https://github.com/mjoacobf))
 
 Me llaman Joaquín.
 
