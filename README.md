@@ -8,9 +8,13 @@ Me llamo Mauricio Joaquín Berrospi Frias, pero me llaman **Joaquín**. Estoy en
 
 ## Proyectos
 
-<a href="https://github.com/mjoacobf/OpenMusicStreaming"><picture><source media="(max-width: 600px)" srcset="assets/openmusic-mobile.svg"><img src="assets/openmusic.svg" alt="Open Music Streaming: escucha y descarga música en Android, sin cuenta ni publicidad. Kotlin y Jetpack Compose" width="100%"></picture></a>
+<a href="https://github.com/mjoacobf/OpenMusicStreaming"><picture><source media="(max-width: 600px)" srcset="assets/openmusic-mobile.svg"><img src="assets/openmusic.svg" alt="Open Music Streaming: escucha y descarga música en Android, sin cuenta ni publicidad. Kotlin y Jetpack Compose. Capturas del reproductor, la búsqueda y el perfil de artista" width="100%"></picture></a>
 
 <a href="https://github.com/mjoacobf/SI421V_SW407V_Proyecto"><picture><source media="(max-width: 600px)" srcset="assets/nexusos-mobile.svg"><img src="assets/nexusos.svg" alt="NexusOS-Sim: simulador de sistema operativo en Python para un banco, con procesos, memoria, archivos y seguridad. Proyecto en equipo" width="100%"></picture></a>
+
+<a href="https://github.com/mjoacobf/FB405-FB402-HPPrime"><picture><source media="(max-width: 600px)" srcset="assets/hpprime-mobile.svg"><img src="assets/hpprime.svg" alt="Estadística en HP Prime: 19 programas en PPL de estadística aplicada (FB405) y cálculo numérico (FB402) que resuelven paso a paso, con capturas de la calculadora" width="100%"></picture></a>
+
+<a href="https://github.com/mjoacobf/GRAFLIB_HPPrime"><picture><source media="(max-width: 600px)" srcset="assets/graflib-mobile.svg"><img src="assets/graflib.svg" alt="GRAFLIB: librería en PPL para que los programas de HP Prime muestren fórmulas, tablas y gráficos, con capturas de la calculadora" width="100%"></picture></a>
 
 <p align="center">
   <a href="https://github.com/mjoacobf/Codigos_Algoritmia_SI205U_2025-2"><picture><source media="(max-width: 600px)" srcset="assets/algoritmia-mobile.svg"><img src="assets/algoritmia.svg" alt="Códigos de Algoritmia y Estructura de Datos en C++" width="49%"></picture></a>

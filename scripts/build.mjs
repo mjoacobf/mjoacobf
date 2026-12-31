@@ -143,13 +143,15 @@ function proyecto(id, color, titulo, sub, tags, arte, vista, accion, tinta = K) 
     etiquetas(25, 446, tags, K, W) + cta(25, 512, tinta, accion));
 }
 
-// Disco de marcos concéntricos y ecualizador escalonado.
-const alturas = [5, 7, 4, 2, 2, 5, 8, 6];
-const arteMusica = R(0, 0, 320, 320, K) +
-  [[ROSA, 120], [K, 100], [AMAR, 82], [K, 62], [CIAN, 44], [K, 20]].map(([c, r]) => `<path fill="${c}" d="M160 ${130 - r}L${160 + r} 130L160 ${130 + r}L${160 - r} 130Z"/>`).join("") +
-  alturas.map((h, i) => Array.from({ length: h }, (_, j) => R(8 + i * 39, 308 - j * 12, 32, 9, [VERDE, AMAR, NARA][Math.min(2, j >> 2)])).join("")).join("");
+// Las imágenes van incrustadas: un SVG dentro del README no puede cargar otros archivos.
+const incrustar = (archivo) => `data:image/${archivo.endsWith(".png") ? "png" : "jpeg"};base64,${readFileSync(join(AQUI, "capturas", archivo)).toString("base64")}`;
+
+// Tres pantallas de la app, publicadas en su repositorio y reducidas a 270 × 600.
+const arteMusica = R(-100, 0, 420, 320, K) +
+  ["reproductor", "busqueda", "perfil-artista"].map((p, i) =>
+    `<svg x="${-90 + i * 137}" y="20" width="126" height="280" viewBox="0 0 270 600"><clipPath id="tel${i}"><rect width="270" height="600" rx="22"/></clipPath><image clip-path="url(#tel${i})" href="${incrustar(`oms-${p}.jpg`)}" width="270" height="600"/></svg>`).join("");
 proyecto("openmusic", AMAR, ["Open Music", "Streaming"], ["Escucha y descarga música en Android,", "sin cuenta ni publicidad."],
-  ["Kotlin", "Jetpack Compose", "GPLv3"], arteMusica, "0 0 320 320");
+  ["Kotlin", "Jetpack Compose", "GPLv3"], arteMusica, "-100 0 420 320");
 
 // Diagrama de Gantt de un Round Robin real: ráfagas 5, 3, 4 y 2 con quantum 2.
 function roundRobin(rafagas, q) {
@@ -170,6 +172,21 @@ const arteOS = R(0, 0, 320, 320, K) +
   roundRobin([5, 3, 4, 2], 2).map(([p, t, d]) => R(56 + t * 17, 62 + p * 54, d * 17, 40, colP[p])).join("");
 proyecto("nexusos", CIAN, ["NexusOS-Sim"], ["Simula el sistema operativo de un banco:", "procesos, memoria y seguridad."],
   ["Python", "Round Robin", "LRU"], arteOS, "0 45 320 230");
+
+// Capturas reales de la HP Prime: cuatro pantallas (320 × 240) recortadas del mosaico que publica cada repositorio.
+function arteCalculadora(archivo, w, h, recortes) {
+  const id = archivo.split(".")[0];
+  return R(-100, 0, 420, 320, K) + `<defs><image id="${id}" href="${incrustar(archivo)}" width="${w}" height="${h}"/></defs>` + recortes.map(([cx, cy], i) =>
+    `<svg x="${-90 + (i % 2) * 204}" y="${9 + (i >> 1) * 155}" width="196" height="147" viewBox="${cx} ${cy} 320 240"><use href="#${id}"/></svg>`).join("");
+}
+// Test Z, índices estacionales, ANOVA y Runge-Kutta 4.
+const arteHP = arteCalculadora("hpprime.png", 984, 990, [[332, 6], [332, 498], [658, 252], [332, 744]]);
+proyecto("hpprime", ROSA, ["Estadística", "en HP Prime"], ["19 programas de estadística aplicada", "y cálculo numérico, paso a paso."],
+  ["FB405", "FB402", "PPL"], arteHP, "-100 0 420 320");
+
+// Fórmulas, intervalo de confianza, dos curvas y región factible.
+proyecto("graflib", AMAR, ["GRAFLIB"], ["Librería para mostrar fórmulas, tablas", "y gráficos en la HP Prime."],
+  ["PPL", "HP Prime", "Python"], arteCalculadora("graflib.png", 1615, 729, [[1, 1], [324, 244], [324, 487], [647, 487]]), "-100 0 420 320");
 
 // ---------- certificación ----------
 // Esquema en estrella con el icono de SQL Server 2025 como tabla de hechos. Azules del propio icono.
